@@ -5,6 +5,7 @@
 !/data1/extencion/
 !/data1/filtros/
 !/data1/ingresos/
+!/README.md
 *.dta
 *.log
 *.smcl
